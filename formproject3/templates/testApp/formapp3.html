@@ -1,0 +1,47 @@
+<!doctype html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Student Submit Form</title>
+    <link rel="stylesheet" href="{% static 'css/formapp3.css' %}">
+</head>
+<body>
+<div class="container">
+    <h1>Student Submit Form</h1>
+    <hr>
+
+    <form method="post">
+        {% csrf_token %}
+
+        <div class="form-group">
+            {{ form.name.label_tag }}
+            {{ form.name }}
+            {{ form.name.errors }}
+        </div>
+
+        <div class="form-group">
+            {{ form.rollno.label_tag }}
+            {{ form.rollno }}
+            {{ form.rollno.errors }}
+        </div>
+
+        <div class="form-group">
+            {{ form.email.label_tag }}
+            {{ form.email }}
+            {{ form.email.errors }}
+        </div>
+
+        <div class="form-group">
+            {{ form.feedback.label_tag }}
+            {{ form.feedback }}
+            {{ form.feedback.errors }}
+        </div>
+
+        <input type="submit" class="btn btn-lg btn-warning" value="Submit">
+    </form>
+</div>
+</body>
+</html>

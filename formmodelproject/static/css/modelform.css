@@ -1,0 +1,152 @@
+/* Container styling */
+.container {
+    margin-top: 50px;
+    padding: 20px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Form styling */
+form {
+    display: inline-block;
+    padding: 20px;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Submit button */
+input[type="submit"] {
+    width: 180px;       /* 👈 fixed width */
+    height: 50px;       /* 👈 fixed height */
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: white;
+    border: none;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.4s ease-in-out;
+    box-shadow: 0 4px 10px rgba(37, 117, 252, 0.3);
+    background-size: 200% 200%;
+    animation: gradientMove 4s ease infinite;
+}
+
+/* Hover effect */
+input[type="submit"]:hover {
+    background: linear-gradient(135deg, #2575fc, #6a11cb);
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 8px 20px rgba(106, 17, 203, 0.4);
+}
+
+/* Gradient animation */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Body gradient animation */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(-45deg, #ff6a00, #ee0979, #2575fc, #6a11cb);
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+}
+
+/* Keyframes for animated background */
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+/* Heading styling */
+h2 {
+    font-size: 36px;          /* 👈 font size */
+    font-weight: 700;         /* bold */
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+
+    /* Gradient text effect */
+   background: linear-gradient(90deg, #00c9ff, #92fe9d, #f7971e, #ff6a88);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    animation: gradientText 6s ease infinite;
+    background-size: 300% 300%;
+}
+
+/* Animate gradient inside text */
+@keyframes gradientText {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+/* Make all form text bold */
+form,
+form * {
+    font-weight: bold;
+    font-size: 16px;   /* 👈 you can increase if needed */
+    color: #222;       /* dark text (change as you like) */
+}
+
+/* Input fields */
+form input[type="text"],
+form input[type="email"],
+form input[type="number"],
+form input[type="password"],
+form textarea,
+form select {
+    width: 300px;
+    height: 40px;
+    padding: 8px 12px;
+    margin: 10px 0;
+    border: 2px solid #6a11cb;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+
+    /* Gradient border on focus */
+    transition: 0.3s ease;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+    outline: none;
+    border-color: #ff6a00;
+    box-shadow: 0 0 10px rgba(255,106,0,0.6);
+}
+
+/* Submit button */
+form input[type="submit"] {
+    width: 150px;
+    height: 45px;
+    background: linear-gradient(90deg, #ff6a00, #ee0979, #2575fc, #6a11cb);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.4s ease-in-out;
+}
+
+/* Button hover animation */
+form input[type="submit"]:hover {
+    transform: scale(1.08);
+    background-position: right center;
+    box-shadow: 0 0 20px rgba(106,17,203,0.8);
+}

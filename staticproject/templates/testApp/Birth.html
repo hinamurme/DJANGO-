@@ -1,0 +1,35 @@
+<!doctype html>
+{%load static%}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <link rel="stylesheet" href="{%static "css\demo.css"%}">
+</head>
+<body>
+<div class="marquee">
+    🎉 Welcome to the {{head_msg}} Celebration! 🎂 Balloons, Cake, and Lots of Fun! 🎉
+</div>
+
+<!-- Moving heading -->
+<h1 class="moving-heading">{{head_msg}}</h1>
+<ul>
+    <li><h2>{{sub_msg1}}</h2></li>
+    <li><h2>{{sub_msg2}}</h2></li>
+    <li><h2>{{sub_msg2}}</h2></li>
+</ul>
+<div class="container">
+    <img src="{% static 'images/dogi.jpg' %}" alt="Dog 1">
+    <img src="{% static 'images/dogi2.jpg' %}" alt="Dog Cake">
+    <img src="{% static 'images/dogi3.jpg' %}" alt="Dog Party">
+</div>
+<ul>
+    <li><a href="/food">FOOD</a></li>
+    <li><a href="/cele">Celebration</a></li>
+    <li><a href="/birth">Birthday</a></li>
+</ul>
+</body>
+</html>

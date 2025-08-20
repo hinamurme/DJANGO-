@@ -1,0 +1,57 @@
+body {
+    color: red;
+    background: linear-gradient(to right, pink, white);
+    min-height: 100vh;
+}
+
+h1 {
+    color: blue;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Heading moves right → left continuously */
+.moving-heading {
+    display: inline-block;
+    white-space: nowrap;
+    animation: move-left 8s linear infinite;
+    position: relative;
+}
+
+@keyframes move-left {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+}
+
+/* Marquee banner style */
+.marquee {
+    width: 100%;
+    background: #ffcccb;
+    color: darkred;
+    font-weight: bold;
+    padding: 10px 0;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 40px 0;
+}
+
+.container img {
+    height: 300px;
+    width: 300px;
+    border: 1px groove;
+    border-radius: 10px;
+    object-fit: cover;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container img:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+}

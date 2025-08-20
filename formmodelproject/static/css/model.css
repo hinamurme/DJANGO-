@@ -1,0 +1,190 @@
+/* ================= GLOBAL STYLING ================= */
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;   /* 👈 allows form + table stack */
+    justify-content: flex-start;
+    align-items: center;
+
+    /* Animated gradient background */
+    background: linear-gradient(-45deg, #ff6a00, #ee0979, #2575fc, #6a11cb);
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Background animation */
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ================= FORM CONTAINER ================= */
+.container {
+    margin-top: 40px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    backdrop-filter: blur(8px);
+    width: 420px;
+    max-width: 95%;
+}
+
+/* Heading with animated gradient text */
+h2 {
+    font-size: 34px;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+    letter-spacing: 2px;
+
+    background: linear-gradient(90deg, #00c9ff, #92fe9d, #f7971e, #ff6a88);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-size: 300% 300%;
+    animation: gradientText 6s ease infinite;
+}
+
+@keyframes gradientText {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ================= FORM STYLING ================= */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+/* Input + textarea fields */
+form input[type="text"],
+form input[type="email"],
+form input[type="number"],
+form input[type="date"],
+form input[type="password"],
+form textarea,
+form select {
+    width: 320px;
+    padding: 12px 15px;
+    border: 2px solid #6a11cb;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #222;
+    background: #fdfdfd;
+    transition: all 0.3s ease;
+}
+
+/* Glow effect on focus */
+form input:focus,
+form textarea:focus,
+form select:focus {
+    border-color: #ff6a00;
+    box-shadow: 0 0 12px rgba(255, 106, 0, 0.6);
+    outline: none;
+    background: #fff;
+}
+
+/* ================= SUBMIT BUTTON ================= */
+form input[type="submit"] {
+    width: 200px;
+    height: 50px;
+    border: none;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff;
+    cursor: pointer;
+
+    background: linear-gradient(90deg, #ff6a00, #ee0979, #2575fc, #6a11cb);
+    background-size: 300% 300%;
+    transition: 0.4s ease-in-out;
+    animation: gradientMove 6s ease infinite;
+    box-shadow: 0 5px 15px rgba(37, 117, 252, 0.3);
+}
+
+/* Button gradient animation */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Hover effect */
+form input[type="submit"]:hover {
+    transform: scale(1.08) translateY(-3px);
+    box-shadow: 0 8px 25px rgba(106, 17, 203, 0.6);
+}
+
+/* ================= TABLE STYLING ================= */
+table {
+    width: 90%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    font-size: 16px;
+    font-weight: 600;
+    text-align: center;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    background: #fff;
+}
+
+/* Table Head */
+table thead {
+    background: linear-gradient(90deg, #6a11cb, #2575fc);
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+table th {
+    padding: 14px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+/* Table Body */
+table td {
+    padding: 12px;
+    color: #222;
+    border-bottom: 1px solid #ddd;
+    transition: 0.3s ease;
+}
+
+/* Row Hover Effect */
+table tbody tr:hover td {
+    background: linear-gradient(90deg, #ff6a00, #ee0979, #2575fc, #6a11cb);
+    color: #000;
+    transform: scale(1.01);
+    transition: all 0.4s ease-in-out;
+}
+
+/* Alternate Row Colors */
+table tbody tr:nth-child(even) td {
+    background: #f9f9f9;
+}
+
+/* Animation for table load */
+@keyframes fadeInRow {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+table tbody tr {
+    animation: fadeInRow 0.6s ease both;
+}
+
+/* Delay animation for each row */
+table tbody tr:nth-child(1) { animation-delay: 0.1s; }
+table tbody tr:nth-child(2) { animation-delay: 0.2s; }
+table tbody tr:nth-child(3) { animation-delay: 0.3s; }
+table tbody tr:nth-child(4) { animation-delay: 0.4s; }

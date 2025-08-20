@@ -1,0 +1,99 @@
+body {
+    background: linear-gradient(135deg, #f9f9f9, #eef3f7);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    margin-top: 60px;
+    max-width: 600px;
+    background: #fff;
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #444;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.form p {
+    text-align: left;
+    margin-bottom: 18px;
+}
+
+label {
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 6px;
+    display: inline-block;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="password"],
+textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #f0ad4e;
+    box-shadow: 0 0 8px rgba(240, 173, 78, 0.3);
+    outline: none;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.btn-warning {
+    background: #f0ad4e;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn-warning:hover {
+    background: #ec971f;
+    transform: translateY(-2px);
+}
+
+.errorlist {
+    color: red;
+    font-size: 14px;
+    margin: 5px 0 10px 0;
+    list-style: none;
+    padding-left: 0;
+}
+/* Animated background only for the form */
+form {
+    background: linear-gradient(270deg, #ff4e50, #1fa2ff, #12d8fa, #a6ffcb, #ff6a00);
+    background-size: 400% 400%;
+    animation: formGradient 10s ease infinite;
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Gradient animation keyframes */
+@keyframes formGradient {
+    0%   { background-position: 0% 50%; }
+    50%  { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}

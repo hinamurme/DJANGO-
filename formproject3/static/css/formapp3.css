@@ -1,0 +1,115 @@
+/* General body style with animated gradient */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+    background: linear-gradient(-45deg, #f9f9f9, #eef3f7, #d1e9ff, #fceabb);
+    background-size: 400% 400%;
+    animation: bodyGradient 15s ease infinite;
+}
+
+/* Animated background for body */
+@keyframes bodyGradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Form container with its own animation */
+.container {
+    width: 500px;
+    height: 400px;
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
+
+    background: linear-gradient(135deg, orange, pink, purple, skyblue);
+    background-size: 300% 300%;
+    animation: formGradient 12s ease infinite;
+}
+
+/* Animated background for form */
+@keyframes formGradient {
+    0% { background-position: left top; }
+    50% { background-position: right bottom; }
+    100% { background-position: left top; }
+}
+
+/* Heading */
+.container h1 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-align: center;
+    color: #333;
+}
+
+/* Form labels */
+label {
+    display: block;
+    font-weight: 600;
+    margin: 10px 0 5px;
+    color: #444;
+}
+
+/* Input fields */
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="password"],
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Input focus effect */
+input:focus,
+textarea:focus {
+    border-color: #f0ad4e;
+    box-shadow: 0 0 8px rgba(240, 173, 78, 0.6);
+    outline: none;
+}
+
+/* Submit button */
+input[type="submit"] {
+    margin-top: 15px;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    background: #f0ad4e;
+    color: #fff;
+    transition: 0.3s ease;
+}
+
+/* Button hover */
+input[type="submit"]:hover {
+    background: #ec971f;
+    transform: scale(1.05);
+}
+
+/* Error messages */
+.errorlist {
+    color: #d9534f;
+    font-size: 13px;
+    margin: 5px 0 0 0;
+    list-style: none;
+    padding: 0;
+}

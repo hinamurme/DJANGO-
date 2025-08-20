@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="utf-8">
+    <title>Pune Jobs</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"
+          integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u"
+          crossorigin="anonymous">
+    <link rel="stylesheet" href="{% static 'css/jobs.css' %}">
+</head>
+<body>
+<header class="text-right" style="background:#f8f8f8; padding:1px margin:20px;">
+  <ul class="nav nav-pills" style="display:inline-flex; gap:10px;">
+    <li><a href="/hyd">HYDJOBS</a></li>
+    <li><a href="/bang">BANGJOBS</a></li>
+    <li><a href="/pune">PUNEJOBS</a></li>
+  </ul>
+</header>
+
+<div class="container">
+    <h1 class="text-center">PUNE JOBS INFORMATION</h1>
+    <hr>
+    {% if punejobs %}
+        {% for job in punejobs %}
+            <div class="panel panel-primary">
+                <div class="panel-heading">
+                    <h3 class="panel-title">{{ job.tittle }}</h3>
+                </div>
+                <div class="panel-body">
+                    <ul class="list-group">
+                        <li class="list-group-item"><strong>Date:</strong> {{ job.date }}</li>
+                        <li class="list-group-item"><strong>Eligibility:</strong> {{ job.eligibility }}</li>
+                        <li class="list-group-item"><strong>Company:</strong> {{ job.company }}</li>
+                        <li class="list-group-item"><strong>Email:</strong> {{ job.email }}</li>
+                        <li class="list-group-item"><strong>Phone No:</strong> {{ job.phoneno }}</li>
+                    </ul>
+                </div>
+            </div>
+        {% endfor %}
+    {% else %}
+        <p class="alert alert-warning">No Pune job records are available at the moment.</p>
+    {% endif %}
+</div>
+</body>
+</html>
